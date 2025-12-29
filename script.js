@@ -47,7 +47,6 @@ function playGame(playerChoice){
     resultDisplay.textContent = result;
 }
 
-
 function ResetDis(){
     ps = 0;
     cs = 0;
